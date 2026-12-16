@@ -105,7 +105,7 @@ describe('Ritournelle & Rivet', () => {
     await user.click(screen.getByRole('button', { name: 'Voir Gradin Lueur en détail' }));
     const dialog = screen.getByRole('dialog', { name: /Gradin Lueur/ });
     expect(within(dialog).getByText(/bougeoir pliable/i)).toBeInTheDocument();
-    expect(within(dialog).getByText(/Accueille trois bougies/i)).toBeInTheDocument();
+    expect(within(dialog).getByText(/Pour trois bougies chauffe-plat/i)).toBeInTheDocument();
 
     await user.click(within(dialog).getByRole('button', { name: 'Ajouter Gradin Lueur au panier' }));
     expect(screen.getByRole('button', { name: 'Panier, 1 article' })).toBeInTheDocument();

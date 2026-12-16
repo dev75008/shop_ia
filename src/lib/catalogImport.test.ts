@@ -1,4 +1,5 @@
 import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import {
   buildCatalogFromCsv,
@@ -159,7 +160,7 @@ describe('parseCatalogSnapshot', () => {
 
 describe('catalogue de démonstration', () => {
   it('contient 12 produits originaux sous 10 € et les 5 catégories', () => {
-    const demoCsv = readFileSync(new URL('../../data/demo-catalog.csv', import.meta.url), 'utf8');
+    const demoCsv = readFileSync(resolve(process.cwd(), 'data/demo-catalog.csv'), 'utf8');
     const snapshot = buildCatalogFromCsv(demoCsv, '2026-12-17T00:00:00.000Z');
 
     expect(snapshot.products).toHaveLength(12);

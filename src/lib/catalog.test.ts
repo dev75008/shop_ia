@@ -30,6 +30,7 @@ const products = [
     category: 'cuisine',
     priceCents: 490,
     short: 'Le bol qui reste dans la main.',
+    description: 'Un bol simple pour le petit-déjeuner.',
     featured: true,
   }),
   product({
@@ -39,6 +40,7 @@ const products = [
     category: 'bureau',
     priceCents: 390,
     short: 'Pour noter ce qui presse.',
+    description: 'Un carnet fin à glisser dans une poche.',
   }),
 ];
 
